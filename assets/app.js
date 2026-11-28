@@ -22,11 +22,11 @@
 
   /* --------------------------- reveal on scroll ------------------------ */
   var groups = [
-    '.hero .wrap > div:first-child > *', '.hero .visual .photo', '.hero .float',
-    '.strip .wrap > div', '.head > *',
+    /* above-the-fold blocks (hero, strip, landing hero + form) are NOT animated: they must paint immediately (LCP) */
+    '.head > *',
     '.grid3 > .card', '.lp-svc > .card', '.steps > .step', '.price > .pcard', '.stores-grid > *', '.reviews > .rev', '.faq > details',
     '.book .wrap > div:first-child > *', '.book .bform', '.fgrid > div',
-    '.lp-hero .wrap > div:first-child > *', '.lp-form', '.lp-final .wrap > *'
+    '.lp-final .wrap > *'
   ];
   groups.forEach(function (sel) {
     $$(sel).forEach(function (el, i) {
