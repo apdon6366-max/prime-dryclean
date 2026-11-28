@@ -129,7 +129,8 @@
   .wafab{padding:14px}
 }
 @media (max-width:600px){
-  .wafab{display:none}
+  .wafab{display:grid;place-items:center;right:14px;bottom:84px;width:58px;height:58px;padding:0}
+  .wafab svg{width:30px;height:30px}
   .lp-top .wrap{height:64px}
   .lp-top .logo img{height:40px}
   .lp-top .phone{display:none}
@@ -203,3 +204,8 @@ h1,h2,h3,h4{font-variant-numeric:lining-nums}
 .lp-top .phone small{font-family:Jost,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-dark)}
 .lp-top .phone b{font-family:Jost,sans-serif;font-size:20px;font-weight:600;letter-spacing:.01em;color:var(--slate);font-variant-numeric:lining-nums tabular-nums;white-space:nowrap}
 @media (max-width:980px){.lp-top .phone .pt small{display:none}.lp-top .phone b{font-size:18px}}
+
+/* whatsapp icon: soft attention pulse */
+.wafab::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#1fa855;opacity:.45;z-index:-1;animation:wapulse 2.6s ease-out infinite}
+@keyframes wapulse{0%{transform:scale(1);opacity:.45}70%,100%{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){.wafab::before{animation:none;display:none}}
