@@ -209,3 +209,8 @@ h1,h2,h3,h4{font-variant-numeric:lining-nums}
 .wafab::before{content:"";position:absolute;inset:0;border-radius:inherit;background:#1fa855;opacity:.45;z-index:-1;animation:wapulse 2.6s ease-out infinite}
 @keyframes wapulse{0%{transform:scale(1);opacity:.45}70%,100%{transform:scale(1.5);opacity:0}}
 @media (prefers-reduced-motion:reduce){.wafab::before{animation:none;display:none}}
+
+/* whatsapp: round icon, bottom corner, on every screen */
+.wafab{display:grid;place-items:center;width:62px;height:62px;padding:0;right:20px;bottom:20px}
+.wafab svg{width:32px;height:32px}
+@media (max-width:600px){.wafab{right:14px;bottom:84px;width:58px;height:58px}.wafab svg{width:30px;height:30px}}
