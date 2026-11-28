@@ -1,0 +1,10 @@
+Placeholder stock photos from Pexels (free licence, commercial use OK, attribution not required).
+Replace with Prime's own store/machine photos before launch.
+
+hero-steam    Ron Lach     pexels.com/photo/10558201
+svc-dryclean  Aliaksei Smalenski  pexels.com/photo/31492553
+svc-wash      Mathias Reding  pexels.com/photo/11213239
+svc-press     Jonathan Borba  pexels.com/photo/28576619
+svc-shoe      SHVETS production  pexels.com/photo/8899959
+svc-ethnic    Aalap Creation  pexels.com/photo/35508909
+svc-corporate Tima Miroshnichenko  pexels.com/photo/8774365
