@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/landing.html",
+      "destination": "/dry-cleaning-laundry-pickup.html",
+      "permanent": true
+    }
+  ]
+}

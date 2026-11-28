@@ -5,7 +5,7 @@
 
   /* ------------------------------ CONFIG ------------------------------ */
   var CFG = {
-    waNumber: '919315163536',            // WhatsApp number, country code first, no +
+    waNumber: '919266744971',            // WhatsApp number, country code first, no +
     // Put a number (rupees) instead of null once the client sends the rate list.
     prices: {
       dry:   { unit: 'per piece', title: 'Dry Cleaning', items: [['Shirt', null], ['Trousers', null], ['Suit (2-piece)', null], ['Saree', null], ['Lehenga', null]] },
