@@ -1,9 +1,8 @@
 {
   "redirects": [
-    {
-      "source": "/landing.html",
-      "destination": "/dry-cleaning-laundry-pickup.html",
-      "permanent": true
-    }
+    { "source": "/landing.html", "destination": "/dry-cleaning-laundry-pickup", "permanent": true },
+    { "source": "/dry-cleaning-laundry-pickup.html", "destination": "/dry-cleaning-laundry-pickup", "permanent": true },
+    { "source": "/dry-cleaning-laundry-gaur-city.html", "destination": "/dry-cleaning-laundry-gaur-city", "permanent": true },
+    { "source": "/free-pickup-dry-cleaning.html", "destination": "/free-pickup-dry-cleaning", "permanent": true }
   ]
 }
