@@ -6,11 +6,34 @@
   /* ------------------------------ CONFIG ------------------------------ */
   var CFG = {
     waNumber: '919266744971',            // WhatsApp number, country code first, no +
-    // Put a number (rupees) instead of null once the client sends the rate list.
+    // Official rate list (Gaur City 2). Each item is [name, price]; price text is shown after the rupee sign.
     prices: {
-      dry:   { unit: 'per piece', title: 'Dry Cleaning', items: [['Shirt', null], ['Trousers', null], ['Suit (2-piece)', null], ['Saree', null], ['Lehenga', null]] },
-      wash:  { unit: 'per kg',    title: 'Wash & Fold',  items: [['Everyday wear', null], ['Bed sheet', null], ['Towel', null], ['Blanket', null], ["Kids' clothes", null]] },
-      press: { unit: 'per piece', title: 'Steam Press',  items: [['Shirt', null], ['Trousers', null], ['Kurta', null], ['Saree', null], ['School uniform', null]] }
+      laundry: { title: 'Laundry Services', items: [
+        ['Wash & Fold', '75/kg'], ['Wash & Iron', '89/kg'], ['Woollen Laundry', '169/kg'], ['Premium Laundry', '149/kg']] },
+      shoes: { title: 'Shoe Cleaning', items: [
+        ['Sports Shoes', '329/pair'], ['Leather Shoes', '369/pair'], ['Formal Shoes', '299/pair']] },
+      ladies: { title: 'Ladies Dry Cleaning', items: [
+        ['Cotton Saree', '199'], ['Work Saree', '299'], ['Saree (Charakh)', '110'], ['Ladies Suit (2 Pc)', '199'], ['Ladies Suit (3 Pc)', '249'],
+        ['Ladies Kurta', '149'], ['Ladies Salwar', '149'], ['Dupatta', '69'], ['Lehenga (1 Pc)', '339'], ['Lehenga (3 Pc)', '449'],
+        ['Maxi', '199'], ['Skirt', '139'], ['Blouse', '79'], ['Blazer / Coat', '249'], ['Gown', '299']] },
+      gents: { title: 'Gents Dry Cleaning', items: [
+        ['Gents Suit (2 Pc)', '339'], ['Gents Suit (3 Pc)', '399'], ['Coat / Blazer', '249'], ['Tie / Collar', '69'], ['Shirt / T-Shirt', '110'],
+        ['Denim', '139'], ['Pant', '110'], ['Half Pant', '79'], ['Safari Suit', '249'], ['Kurta', '199'],
+        ['Undergarments', '110/pair'], ['Kurta (Work)', '249'], ['Pajama', '349'], ['Achkan', '349']] },
+      woollen: { title: 'Woollen Dry Cleaning', items: [
+        ['Sweater Full Sleeves', '199'], ['Sweater Half Sleeves', '129'], ['Light Jacket', '199'], ['Heavy Jacket', '299'], ['Leather Jacket', '349'],
+        ['Sweatshirt', '129'], ['Long Coat', '349'], ['Muffler / Stole', '89'], ['Cap', '89'], ['Ordinary Shawl', '139'],
+        ['Special Shawl', '199'], ['Shirt / Top', '149']] },
+      household: { title: 'Household Cleaning', items: [
+        ['Simple Curtain', '139/panel'], ['Curtain with Lining', '199/panel'], ['Special Curtain', '249/panel'], ['Special Curtain with Lining', '299/panel'],
+        ['Double Bedsheet', '139'], ['Single Bedsheet', '99'], ['Pillow Cover', '49'], ['Dari', '12/sq. ft.'], ['Carpet', '21/sq. ft.'],
+        ['Stuffed Toy', '269'], ['Single Blanket', '269'], ['Double Blanket', '349'], ['Single Quilt', '349'], ['Double Quilt', '449'], ['Comforter', '299']] },
+      kids: { title: 'Kids Dry Cleaning', items: [
+        ['Baby Frock (Small)', '199'], ['Baby Frock (Large)', '249'], ['Boys School Uniform', '269'], ['Boys Suit (2 Pc)', '249'],
+        ['Boys Suit (3 Pc)', '299'], ['Kids Coat', '199']] },
+      packages: { title: 'Monthly Laundry Packages', items: [
+        ['Standard (30 days): Wash, Fold, Iron, Dettol Wash, up to 20 kg', '1,500'],
+        ['Premium (45 days): Wash, Fold, Iron, Dettol Wash, Softener & Comfort', '2,500']] }
     },
     // words that tell us a typed society / sector is inside the service area
     areaWords: ['gaur', 'noida ext', 'noida extension', 'greater noida west', 'gnw', 'shahberi', 'shahbery', 'crossings', 'republik', 'techzone', 'tech zone', 'ace city', 'ajnara', 'supertech', 'arihant', 'amrapali', 'panchsheel', 'sunworld', 'cleo county', 'migsun', 'mahagun', 'bisrakh']
@@ -69,9 +92,9 @@
     var out = '';
     Object.keys(CFG.prices).forEach(function (k) {
       var g = CFG.prices[k];
-      out += '<div class="pcard rv in"><h3>' + g.title.replace('&', '&amp;') + ' <span>' + g.unit + '</span></h3><ul>' +
+      out += '<div class="pcard rv in"><h3>' + g.title.replace('&', '&amp;') + '</h3><ul>' +
         g.items.map(function (i) {
-          return '<li>' + i[0] + (i[1] == null ? '<b class="ph">On request</b>' : '<b>&#8377;' + i[1] + '</b>') + '</li>';
+          return '<li>' + i[0] + '<b>&#8377;' + i[1] + '</b></li>';
         }).join('') + '</ul></div>';
     });
     box.innerHTML = out;

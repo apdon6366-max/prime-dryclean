@@ -175,6 +175,8 @@ footer h4{font-size:22px}
 .lp-hero .tagline{margin-bottom:16px}
 a,button,input,select,summary{touch-action:manipulation}
 h1,h2,h3{text-wrap:balance}
+.pnote{text-align:center;margin:24px 0 0;color:var(--slate);font-weight:500}
+.pnote b{color:var(--gold-dark)}
 .h1-kw{display:block;font-family:'Jost',sans-serif;font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;line-height:1.4;color:var(--ink-soft,#566079);margin-bottom:14px}
 @media (max-width:600px){.h1-kw{font-size:12px;letter-spacing:.12em}}
 .btn--gold,.mcta a.g{background:var(--gold-grad);color:var(--slate);border-color:transparent}
