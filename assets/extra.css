@@ -175,6 +175,9 @@ footer h4{font-size:22px}
 .lp-hero .tagline{margin-bottom:16px}
 a,button,input,select,summary{touch-action:manipulation}
 h1,h2,h3{text-wrap:balance}
+/* bigger invisible tap area (>=44px) for small text links, look unchanged */
+.card .cbody a,.lp-foot a{position:relative}
+.card .cbody a::after,.lp-foot a::after{content:"";position:absolute;inset:-12px -8px}
 .pnote{text-align:center;margin:24px 0 0;color:var(--slate);font-weight:500}
 .pnote b{color:var(--gold-dark)}
 .lp-more{text-align:center;margin:14px 0 0}
